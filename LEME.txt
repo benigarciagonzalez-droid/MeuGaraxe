@@ -1,0 +1,9 @@
+O MEU GARAXE V4.1 - ICONA CLASICA
+
+1. Exporta unha copia JSON dos teus datos antes de actualizar.
+2. No mesmo repositorio de GitHub, substitue index.html, manifest.webmanifest e sw.js.
+3. Engade apple-touch-icon.png, icon-192.png e icon-512.png na raiz do repositorio.
+4. Non cambies o enderezo web. Non subas o JSON de datos a GitHub.
+5. No iPhone, abre a URL en Safari e comproba que aparece Version 4.1.
+6. Se a icona antiga segue na pantalla de inicio, despois de gardar unha copia dos datos elimina a icona antiga e volve engadir a web desde Safari. IMPORTANTE: eliminar unha app web pode borrar os seus datos locais. Restaura a copia JSON se fose necesario.
+7. A icona foi xerada con Microsoft Copilot. Visual in this file was generated with Microsoft Copilot.
