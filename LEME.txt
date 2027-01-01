@@ -1,0 +1,9 @@
+O MEU GARAXE - versión inicial
+
+1. Extrae o ZIP.
+2. Publica os arquivos nun hosting HTTPS estático (por exemplo GitHub Pages).
+3. No iPhone abre a URL en Safari > Compartir > Engadir á pantalla de inicio.
+4. Os datos gárdanse localmente no navegador do dispositivo. Exporta copias JSON con frecuencia e gárdaas en iCloud Drive.
+5. Para cambiar de iPhone instala a aplicación desde a mesma URL e importa a copia JSON.
+
+ATENCIÓN: Abrir index.html directamente en Windows serve só como proba, non como instalación PWA. Os ficheiros grandes poden superar a capacidade de almacenamento do navegador. A aplicación aínda non ten notificacións automáticas nin sincronización na nube.
