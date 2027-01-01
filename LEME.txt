@@ -1,9 +1,8 @@
-O MEU GARAXE V4.1 - ICONA CLASICA
-
-1. Exporta unha copia JSON dos teus datos antes de actualizar.
-2. No mesmo repositorio de GitHub, substitue index.html, manifest.webmanifest e sw.js.
-3. Engade apple-touch-icon.png, icon-192.png e icon-512.png na raiz do repositorio.
-4. Non cambies o enderezo web. Non subas o JSON de datos a GitHub.
-5. No iPhone, abre a URL en Safari e comproba que aparece Version 4.1.
-6. Se a icona antiga segue na pantalla de inicio, despois de gardar unha copia dos datos elimina a icona antiga e volve engadir a web desde Safari. IMPORTANTE: eliminar unha app web pode borrar os seus datos locais. Restaura a copia JSON se fose necesario.
-7. A icona foi xerada con Microsoft Copilot. Visual in this file was generated with Microsoft Copilot.
+O MEU GARAXE V4.2 - GRAFICA DE QUILOMETROS
+1. Fai unha copia JSON da aplicación antes de actualizar.
+2. No mesmo repositorio de GitHub, substitúe index.html e sw.js.
+3. Engade apple-touch-icon-v2.png se aínda non existe no repositorio. Conserva os outros arquivos da V4.1.
+4. Abre a mesma URL no iPhone e comproba que pon Versión 4.2.
+5. A gráfica de km usa unha escala adaptada aos datos; non modifica ningunha lectura.
+6. Non subas o JSON persoal a GitHub.
+7. Visual in this file was generated with Microsoft Copilot.
