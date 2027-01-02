@@ -72,4 +72,22 @@ let exportBtn=$('#export'),importBtn=$('#import'),importFile=$('#importFile');if
 if(importBtn&&importFile)importBtn.addEventListener('click',async e=>{e.preventDefault();e.stopImmediatePropagation();let f=importFile.files[0];if(!f)return alert('Selecciona unha copia JSON.');try{let d=JSON.parse(await f.text());if(!d||!Array.isArray(d.vehicles)||!Array.isArray(d.maintenance)||!Array.isArray(d.readings))throw Error('Copia non válida');if(!confirm('Restaurar a copia substitúe TODOS os datos actuais, incluídas as referencias. Continuar?'))return;localStorage.setItem(DB,JSON.stringify(d));localStorage.setItem(PK,JSON.stringify(Array.isArray(d.parts)?d.parts:[]));location.reload()}catch(err){alert('Non se puido restaurar: '+err.message)}},true);
 // Eliminar un vehículo tamén elimina as súas referencias na seguinte apertura.
 let d=get();if(d&&Array.isArray(d.vehicles)){let ids=new Set(d.vehicles.map(v=>v.id)),filtered=parts.filter(x=>ids.has(x.vehicleId));if(filtered.length!==parts.length){parts=filtered;save()}}
-})();</script></body></html>
+})();</script><script>(()=>{
+if(window.__garaxe48)return;window.__garaxe48=true;
+const css=`:root{--primary:#c62828!important;--accent:#e53935!important;--blue:#c62828!important;--link:#ef5350!important}button.primary,.primary,button[class*="primary"],.btn-primary,.active:not(input),nav button.active,#v43nav button.active{background-color:#b71c1c!important;border-color:#b71c1c!important;color:white!important}button:not(.danger):focus-visible{outline-color:#ef5350!important}a{accent-color:#e53935}input,select{accent-color:#c62828}#v43nav button,#v47parts button{border-color:#a52a2a}#v43nav button:hover,#v47parts button:hover{border-color:#ef5350}`;
+let style=document.getElementById('garaxe48-red');if(!style){style=document.createElement('style');style.id='garaxe48-red';style.textContent=css;document.head.appendChild(style)}
+const id='garaxe48-info';
+function update(){
+let candidates=[...document.querySelectorAll('section,article,div')].filter(e=>/informaci[oó]n/i.test((e.id||'')+' '+(e.className||''))&&e.children.length>0);
+let host=candidates.find(e=>/info/i.test(e.id||'')&&!/button|nav/i.test(e.id||''));
+if(!host){const heading=[...document.querySelectorAll('h1,h2,h3')].find(e=>/^\s*(?:ℹ️\s*)?informaci[oó]n\s*$/i.test(e.textContent.trim()));if(heading)host=heading.parentElement}
+if(!host)return;
+if(document.getElementById(id))return;
+let block=document.createElement('section');block.id=id;block.style.cssText='margin:16px 0;padding:16px;border:1px solid #a52a2a;border-radius:12px;line-height:1.6';
+let title=document.createElement('h3');title.textContent='Novidades e funcións · V4.8';title.style.margin='0 0 10px';block.appendChild(title);
+let list=document.createElement('ul');list.style.cssText='margin:0;padding-left:22px';
+['🚗 Fichas individuais e navegación por vehículo','🔧 Historial de mantementos por categorías e avisos por km','📊 Gráficas desprazables con filtros temporais','📖 Lecturas de km e gastos en listas despregables','📋 Historial de ITV e avisos ICS de ITV e seguro','🔩 Referencias de pezas: marcas, códigos, fotos e ligazóns','💾 Copias JSON e restauración de datos','📅 Recordatorio mensual para actualizar quilómetros','🎨 Deseño negro e vermello, con modo claro/escuro'].forEach(t=>{let li=document.createElement('li');li.textContent=t;list.appendChild(li)});block.appendChild(list);host.appendChild(block);
+}
+update();new MutationObserver(()=>{if(!document.getElementById(id))update()}).observe(document.body,{childList:true,subtree:true});
+})();</script>
+</body></html>
